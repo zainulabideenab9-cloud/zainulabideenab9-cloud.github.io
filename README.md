@@ -1,25 +1,25 @@
 # Zain Ul Abideen — Portfolio
 
-A static, one-page GitHub Pages portfolio for Zain Ul Abideen, Data Scientist / AI Engineer. Each project title links to its source code. LahoreSmog also has a live demo.
+A static, one-page GitHub Pages portfolio for Zain Ul Abideen, Data Scientist / AI Engineer. The page uses system fonts and local CSS. The navigation and all project content work with JavaScript disabled.
 
 ## Run locally
 
-Extract the archive and open `index.html` in a browser. The page uses local files and system fonts. All sections and navigation work with JavaScript disabled.
+Extract the zip and open `index.html` in a browser. To serve the page over HTTP, run `python -m http.server 8000` from the extracted directory and open `localhost:8000`.
 
-## Repository files
+## Files at the repository root
 
-- `index.html` contains the page content, project descriptions, and links.
-- `styles.css` sets the typography, spacing, and responsive layout.
+- `index.html` contains the navigation, profile, skills, six projects, highlights, and contact links.
+- `styles.css` defines the responsive layout, cards, typography, and keyboard focus styles.
 - `script.js` updates the copyright year.
-- `README.md` describes the portfolio and how to run it.
+- `README.md` contains these instructions.
 
-For GitHub Pages, place these four files at the root of the publishing branch and select that branch and its root folder as the Pages source.
+For GitHub Pages, copy the four files into the root of the publishing branch. In the repository’s Pages settings, choose that branch and its root folder as the publishing source.
 
 ## Featured projects
 
-1. [Zuban AI](https://github.com/zainulabideenab9-cloud/Zuban_AI) — Roman Urdu commerce agent and language model evaluation tools.
-2. [LahoreSmog](https://github.com/zainulabideenab9-cloud/Smog_prediction) — Lahore air-quality forecasts and outdoor planning. [Live demo](https://lahoresmog.vercel.app)
-3. [Apna Mistri](https://github.com/zainulabideenab9-cloud/Apna_Mistri) — Flutter and Python home-services marketplace.
-4. [Business Reporting System](https://github.com/zainulabideenab9-cloud/Business-reporting-system) — Streamlit and MySQL dashboards for business reporting.
-5. [Smart Solar AI](https://github.com/zainulabideenab9-cloud/Smart-Solar-Ai) — Solar and battery sizing, consumption forecasting, and anomaly detection.
-6. [Sales & Operations Dashboard](https://github.com/zainulabideenab9-cloud/sales-dashboard-sample) — E-commerce data cleaning and sales reporting.
+1. [Zuban AI](https://github.com/zainulabideenab9-cloud/Zuban_AI) — language models.
+2. [LahoreSmog](https://github.com/zainulabideenab9-cloud/Smog_prediction) — air quality. [Open the LahoreSmog live demo](https://lahoresmog.vercel.app).
+3. [Apna Mistri](https://github.com/zainulabideenab9-cloud/Apna_Mistri) — mobile marketplace.
+4. [Business Reporting System](https://github.com/zainulabideenab9-cloud/Business-reporting-system) — business intelligence.
+5. [Smart Solar AI](https://github.com/zainulabideenab9-cloud/Smart-Solar-Ai) — energy forecasting.
+6. [Sales & Operations Dashboard](https://github.com/zainulabideenab9-cloud/sales-dashboard-sample) — sales analytics.
