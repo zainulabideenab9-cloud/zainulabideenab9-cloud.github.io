@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zain Ul Abideen’s portfolio of language model evaluations, forecasting tools, and data applications.">
+  <meta name="description" content="Zain Ul Abideen’s portfolio of AI, data science, and practical software projects.">
+  <meta name="theme-color" content="#ffffff">
   <title>Zain Ul Abideen | Data Scientist / AI Engineer</title>
-  <link rel="stylesheet" href="styles.css?v=a1f2877">
-  <script src="script.js?v=a1f2877" defer></script>
+  <link rel="stylesheet" href="styles.css?v=aesthetic1">
+  <script src="script.js?v=aesthetic1" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <div class="wrap masthead">
-      <a class="identity" href="#top"><span class="mark" aria-hidden="true">Z</span>Zain Ul Abideen</a>
-      <nav aria-label="Main navigation">
+      <a class="identity" href="#top" aria-label="Zain Ul Abideen, back to top">
+        <span class="mark" aria-hidden="true">Z</span>
+        <span>Zain Ul Abideen</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -22,10 +27,12 @@
       </nav>
     </div>
   </header>
+
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-layout">
-        <div>
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio</p>
           <h1 id="name">Zain Ul Abideen</h1>
           <p class="role">Data Scientist / AI Engineer</p>
           <p class="lead">I build tools that put data to work, from a shopping assistant that understands Roman Urdu to a forecast that helps Lahore residents plan time outdoors.</p>
@@ -34,27 +41,40 @@
             <a class="text-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="profile card">
-          <div class="monogram" aria-hidden="true"><span>ZUA</span></div>
+
+        <aside class="profile card" aria-label="Portfolio snapshot">
+          <div class="profile-heading">
+            <div class="monogram" aria-hidden="true">ZUA</div>
+            <div class="profile-intro">
+              <p class="eyebrow">At a glance</p>
+              <p>Selected work and engineering checks</p>
+            </div>
+          </div>
           <dl class="profile-facts">
-            <div><dt>Featured projects</dt><dd>6</dd></div>
-            <div><dt>Zuban AI tests</dt><dd>75</dd></div>
+            <div>
+              <dt>Featured projects</dt>
+              <dd>06</dd>
+            </div>
+            <div>
+              <dt>Zuban AI tests</dt>
+              <dd>75</dd>
+            </div>
           </dl>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <section class="wrap about section" id="about">
-      <h2>About</h2>
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
       <p>I work across machine learning, app development, and business reporting. I like the part where a model becomes something a person can use. For Zuban AI, that means testing an assistant across a shopping conversation. For a sales dashboard, it means tracing a revenue figure back to the rows behind it.</p>
     </section>
 
-    <section class="tint" id="skills">
+    <section class="tint-section" id="skills" aria-labelledby="skills-title">
       <div class="wrap section">
-        <h2>Skills</h2>
+        <h2 id="skills-title">Skills</h2>
         <div class="skill-grid">
-          <div class="skill-group">
-            <h3>Data &amp; models</h3>
+          <section class="skill-group" aria-labelledby="skills-data">
+            <h3 id="skills-data">Data &amp; models</h3>
             <ul class="chips">
               <li>Python</li>
               <li>SQL</li>
@@ -62,117 +82,126 @@
               <li>scikit-learn</li>
               <li>TensorFlow</li>
             </ul>
-          </div>
-          <div class="skill-group">
-            <h3>App development</h3>
+          </section>
+          <section class="skill-group" aria-labelledby="skills-apps">
+            <h3 id="skills-apps">App development</h3>
             <ul class="chips">
               <li>FastAPI</li>
               <li>Streamlit</li>
               <li>Flutter</li>
               <li>Dart</li>
             </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Storage &amp; delivery</h3>
+          </section>
+          <section class="skill-group" aria-labelledby="skills-tools">
+            <h3 id="skills-tools">Tools &amp; databases</h3>
             <ul class="chips">
-              <li>MySQL</li>
-              <li>SQLite</li>
               <li>Docker</li>
               <li>GitHub Actions</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
             </ul>
-          </div>
+          </section>
         </div>
       </div>
     </section>
 
-    <section class="wrap section" id="projects">
-      <h2>Selected projects</h2>
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Selected projects</h2>
+        <p>Tools and applications built around practical problems.</p>
+      </div>
+
       <div class="project-grid">
-          <article class="project card">
-            <p class="category">Language models</p>
-            <h3>Zuban AI</h3>
-            <p>A local commerce agent handles shopping conversations in Roman Urdu. Its evaluation engine benchmarks model responses across the same workflows.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>LLM evaluation</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/Zuban_AI" aria-label="View Zuban AI on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project card">
-            <p class="category">Air quality</p>
-            <h3>LahoreSmog</h3>
-            <p>An interactive map shows Lahore’s PM2.5 and air-quality forecasts. The outdoor planner and alerts help people decide when to head outside.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>Python</li>
-              <li>scikit-learn</li>
-              <li>Vercel</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/Smog_prediction" aria-label="View LahoreSmog on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-              <a href="https://lahoresmog.vercel.app">Live demo <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project card">
-            <p class="category">Mobile marketplace</p>
-            <h3>Apna Mistri</h3>
-            <p>A Flutter app connects Lahore households with home-service workers. The Python backend tracks bookings, worker verification, and complaints.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>Flutter</li>
-              <li>Python</li>
-              <li>SQLite</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/Apna_Mistri" aria-label="View Apna Mistri on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project card">
-            <p class="category">Business intelligence</p>
-            <h3>Business Reporting System</h3>
-            <p>Managers can follow project budgets and customer KPIs in one dashboard. Role-based access, audit records, and exports support the reporting workflow.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>Streamlit</li>
-              <li>MySQL</li>
-              <li>Plotly</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/Business-reporting-system" aria-label="View Business Reporting System on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project card">
-            <p class="category">Energy forecasting</p>
-            <h3>Smart Solar AI</h3>
-            <p>A solar and battery sizing tool forecasts consumption and flags unusual usage. Generation and payback estimates help compare installation options.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>FastAPI</li>
-              <li>scikit-learn</li>
-              <li>TensorFlow</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/Smart-Solar-Ai" aria-label="View Smart Solar AI on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project card">
-            <p class="category">Sales analytics</p>
-            <h3>Sales &amp; Operations Dashboard</h3>
-            <p>A cleaning workflow turns messy e-commerce records into an analysis-ready dataset. Streamlit and offline HTML dashboards show revenue, orders, and average order value.</p>
-            <ul class="tags" aria-label="Project technologies">
-              <li>Pandas</li>
-              <li>Streamlit</li>
-              <li>HTML</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/zainulabideenab9-cloud/sales-dashboard-sample" aria-label="View Sales &amp; Operations Dashboard on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
+        <article class="project card">
+          <p class="category">Language models</p>
+          <h3>Zuban AI</h3>
+          <p class="project-description">A local commerce agent handles shopping conversations in Roman Urdu. Its evaluation engine benchmarks model responses across the same workflows.</p>
+          <ul class="tags" aria-label="Zuban AI technologies">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>LLM evaluation</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/Zuban_AI">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <p class="category">Air quality</p>
+          <h3>LahoreSmog</h3>
+          <p class="project-description">An interactive map shows Lahore’s PM2.5 and air-quality forecasts. The outdoor planner and alerts help people decide when to head outside.</p>
+          <ul class="tags" aria-label="LahoreSmog technologies">
+            <li>Python</li>
+            <li>scikit-learn</li>
+            <li>Vercel</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/Smog_prediction">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://lahoresmog.vercel.app">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <p class="category">Mobile marketplace</p>
+          <h3>Apna Mistri</h3>
+          <p class="project-description">A Flutter app connects Lahore households with home-service workers. The Python backend tracks bookings, worker verification, and complaints.</p>
+          <ul class="tags" aria-label="Apna Mistri technologies">
+            <li>Flutter</li>
+            <li>Python</li>
+            <li>SQLite</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/Apna_Mistri">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <p class="category">Business intelligence</p>
+          <h3>Business Reporting System</h3>
+          <p class="project-description">Managers can follow project budgets and customer KPIs in one dashboard. Role-based access, audit records, and exports support the reporting workflow.</p>
+          <ul class="tags" aria-label="Business Reporting System technologies">
+            <li>Streamlit</li>
+            <li>MySQL</li>
+            <li>Plotly</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/Business-reporting-system">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <p class="category">Energy forecasting</p>
+          <h3>Smart Solar AI</h3>
+          <p class="project-description">A solar and battery sizing tool forecasts consumption and flags unusual usage. Generation and payback estimates help compare installation options.</p>
+          <ul class="tags" aria-label="Smart Solar AI technologies">
+            <li>FastAPI</li>
+            <li>scikit-learn</li>
+            <li>TensorFlow</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/Smart-Solar-Ai">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <p class="category">Sales analytics</p>
+          <h3>Sales &amp; Operations Dashboard</h3>
+          <p class="project-description">A cleaning workflow turns messy e-commerce records into an analysis-ready dataset. Streamlit and offline HTML dashboards show revenue, orders, and average order value.</p>
+          <ul class="tags" aria-label="Sales and Operations Dashboard technologies">
+            <li>Pandas</li>
+            <li>Streamlit</li>
+            <li>HTML</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/zainulabideenab9-cloud/sales-dashboard-sample">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="tint" id="highlights">
+    <section class="tint-section" id="highlights" aria-labelledby="highlights-title">
       <div class="wrap section">
-        <h2>Project highlights</h2>
+        <h2 id="highlights-title">Project highlights</h2>
         <div class="proof-grid">
           <article class="proof card">
             <h3>Zuban AI</h3>
@@ -193,7 +222,8 @@
       </div>
     </section>
   </main>
-  <footer class="wrap" id="contact">
+
+  <footer class="site-footer wrap" id="contact">
     <div class="contact section">
       <div>
         <h2>Contact</h2>
